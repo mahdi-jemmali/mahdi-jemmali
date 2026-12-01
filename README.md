@@ -34,9 +34,9 @@ University of Sharjah, United Arab Emirates
 
 
 ## 👨‍🏫 About Me
-
-I am an Associate Professor at the College of Computing 
-and Informatics, University of Sharjah, UAE.
+I am an Associate Professor in the Department of Computer Science, 
+College of Computing and Informatics, University of Sharjah, 
+United Arab Emirates.
 
 My research focuses on developing advanced algorithms,
 optimization models, and artificial intelligence methods
