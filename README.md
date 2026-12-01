@@ -20,6 +20,17 @@ University of Sharjah, United Arab Emirates
 
 ---
 
+
+<p align="center">
+  <a href="https://orcid.org/0000-0003-3462-8739">
+    <img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"/>
+  </a>
+  <a href="mailto:mjemmali@sharjah.ac.ae">
+    <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+</p>
+
+
 ## 👨‍🏫 About Me
 
 I am an Associate Professor at the College of Computing 
