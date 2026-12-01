@@ -1,11 +1,13 @@
 
 <h1 align="center">Dr. Mahdi Jemmali</h1>
 
-<h3 align="center">
+<h3 align="center"> 
 Associate Professor | Researcher | Top 2% Scientist
 </h3>
 
 <p align="center">
+Department of Computer Science<br>
+College of Computing and Informatics<br>
 University of Sharjah, United Arab Emirates
 </p>
 
