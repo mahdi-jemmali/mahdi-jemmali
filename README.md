@@ -43,13 +43,11 @@ to solve complex industrial and real-world problems.
 - Industrial Optimization
 - Energy-Aware Scheduling
 
+
 ## 🎓 Academic Background
 
-| Degree | Institution | Year |
-|---|---|---|
-| Ph.D. in Computer Science | University of Tunis | 2011 |
-| M.S. in Mathematical Engineering | Polytechnic School of Tunisia | 2005 |
-| Engineering Degree | National School of Computer Science | 2003 |
+- Ph.D. in Computer Science, University of Tunis, 2011.
+
 
 ## 🛠️ Research Tools and Technologies
 
