@@ -1,7 +1,8 @@
 
+
 <h1 align="center">Dr. Mahdi Jemmali</h1>
 
-<h3 align="center"> 
+<h3 align="center">
 Associate Professor | Researcher | Top 2% Scientist
 </h3>
 
@@ -10,6 +11,7 @@ Department of Computer Science<br>
 College of Computing and Informatics<br>
 University of Sharjah, United Arab Emirates
 </p>
+
 
 <p align="center">
   <img src="https://img.shields.io/badge/Artificial_Intelligence-0078D4?style=for-the-badge"/>
